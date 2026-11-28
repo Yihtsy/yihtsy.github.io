@@ -14,7 +14,7 @@ author_profile: true
 
 1. Yang, Yiran, Huang, Lihe, **Yih, Tsy**\*, & Zhou, Deyu. (2026). Examining influencing factors in measuring mean length of utterance: A case study of chinese-speaking older adults with cognitive decline. _Language and Health_, _4_(1), 100085. [https://doi.org/10.1016/j.laheal.2026.100085](https://doi.org/10.1016/j.laheal.2026.100085) [[PDF](https://yihtsy.github.io/files/yang-huang-yih-zhou-2026-examining.pdf)]
 
-1. **Yih, Tsy**, Ding, Dian, Che, Yiran, Huang, Lihe\*. (2026). Which dependency distance measure best reflects the cognitive abilities? Evidence from oral production of older adults with varying cognitive levels. *Linguistics Vanguard*. [https://doi.org/10.1515/lingvan-2025-0196](https://doi.org/10.1515/lingvan-2025-0196) (**SSCI**)
+1. **Yih, Tsy**, Ding, Dian, Che, Yiran, Huang, Lihe\*. (2026). Which dependency distance measure best reflects the cognitive abilities? Evidence from oral production of older adults with varying cognitive levels. *Linguistics Vanguard*. [https://doi.org/10.1515/lingvan-2025-0196](https://doi.org/10.1515/lingvan-2025-0196) (**SSCI**) [[PDF](https://yihtsy.github.io/files/Yih%20et%20al.%202026%20Which%20dependency%20distance%20measure%20best%20reflects%20cognitive%20abilities%20%20Evidence%20from%20oral%20production%20of%20older%20adults%20with%20varying%20cognitive%20levels%20%5BJ%5D.pdf)]
 
 1. **叶子**, 赵耀, 刘海涛. 异形词规范效力、语体影响与混用原因探析. (2026). 《辞书研究》第2期, 1-13. [[PDF](https://yihtsy.github.io/files/叶子-赵-刘-2026-异形词.pdf)] (CSSCI扩展版)
  
@@ -28,9 +28,9 @@ author_profile: true
 
 1. **Yih, Tsy**, Liu, Haitao. (2023). The meaning distributions on different levels of granularity. *Glottometrics*, 54, 13–38. [https://doi.org/10.53482/2023_54_405](https://doi.org/10.53482/2023_54_405) (ESCI) [[PDF](https://yihtsy.github.io/files/yih-liu-2023-meaning.pdf)]
 
-1. **叶子**, 刘海涛\*. (2023). 配价研究前沿进展. 《外语学刊》第1期, 19–26. [https://doi.org/10.16263/j.cnki.23-1071/h.2023.01.003](https://doi.org/10.16263/j.cnki.23-1071/h.2023.01.003) (CSSCI扩展版)
+1. **叶子**, 刘海涛\*. (2023). 配价研究前沿进展. 《外语学刊》第1期, 19–26. [https://doi.org/10.16263/j.cnki.23-1071/h.2023.01.003](https://doi.org/10.16263/j.cnki.23-1071/h.2023.01.003) (CSSCI扩展版) [[PDF](https://yihtsy.github.io/files/%E5%8F%B6%E5%AD%90%20%E5%88%98%E6%B5%B7%E6%B6%9B%202023%20%E9%85%8D%E4%BB%B7%E7%A0%94%E7%A9%B6%E5%89%8D%E6%B2%BF%E8%BF%9B%E5%B1%95.pdf)]
 
-1. **叶子**. (2020). 经典语义地图模型求解的非唯一性问题. 《常熟理工学院学报》第1期, 69–78. [https://doi.org/10.16101/j.cnki.cn32-1749/z.2020.06.011](https://doi.org/10.16101/j.cnki.cn32-1749/z.2020.06.011) [[人大复印链接](https://www.rdfybk.com/qw/detail?id=816787)] (2020年度优秀论文; **人大复印《语言文字学》全文收录**)
+1. **叶子**. (2020). 经典语义地图模型求解的非唯一性问题. 《常熟理工学院学报》第1期, 69–78. [https://doi.org/10.16101/j.cnki.cn32-1749/z.2020.06.011](https://doi.org/10.16101/j.cnki.cn32-1749/z.2020.06.011) [[人大复印链接](https://www.rdfybk.com/qw/detail?id=816787)] (2020年度优秀论文; **人大复印《语言文字学》全文收录**) [[PDF](https://yihtsy.github.io/files/%E5%8F%B6%E5%AD%90%202020%20%E7%BB%8F%E5%85%B8%E8%AF%AD%E4%B9%89%E5%9C%B0%E5%9B%BE%E6%A8%A1%E5%9E%8B%E6%B1%82%E8%A7%A3%E7%9A%84%E9%9D%9E%E5%94%AF%E4%B8%80%E6%80%A7%E9%97%AE%E9%A2%98.pdf)]
 
 1. **叶子**. (2019). 分类词的统一描写框架. 《常熟理工学院学报》第1期, 94–101. [https://doi.org/10.16101/j.cnki.cn32-1749/z.2019.01.012](https://doi.org/10.16101/j.cnki.cn32-1749/z.2019.01.012)
 
@@ -44,9 +44,9 @@ author_profile: true
 
 3. **Yih, Tsy**, Dai, Zheyuan. (2024). UPOS-DEPREL mismatches: Detecting annotation errors and improving UD guidelines based on linguistic knowledge. *PACLIC37*. [https://aclanthology.org/2023.paclic-1.5/](https://aclanthology.org/2023.paclic-1.5/) (ACL Anthology, Scopus)
 
-4. **Yih, Tsy**, Yan, Jianwei, Liu, Haitao*. (2023). How syntactic analysis influences the calculation of mean dependency distance. *PACLIC36*. [https://aclanthology.org/2022.paclic-1.10/](https://aclanthology.org/2022.paclic-1.10/) (ACL Anthology, Scopus)
+4. **Yih, Tsy**, Yan, Jianwei, Liu, Haitao*. (2023). How syntactic analysis influences the calculation of mean dependency distance. *PACLIC36*. [https://aclanthology.org/2022.paclic-1.10/](https://aclanthology.org/2022.paclic-1.10/) (ACL Anthology, Scopus) [[PDF](https://yihtsy.github.io/files/Yih%20et%20al.%20%E5%8F%B6%E5%AD%90%20%E7%AD%89%202022%20How%20syntactic%20analysis%20influences%20the%20calculation%20of%20mean%20dependency%20distance%20%20Evidence%20from%20the%20enhanced%20dependency%20representation.pdf)]
 
-5. **Yih, Tsy**, Liu, Haitao\*. (2023). A preliminary quantitative investigation of Chinese monosyndetic coordinators. *CLSW2022*. [https://doi.org/10.1007/978-3-031-28956-9_6](https://doi.org/10.1007/978-3-031-28956-9_6) (EI) 
+5. **Yih, Tsy**, Liu, Haitao\*. (2023). A preliminary quantitative investigation of Chinese monosyndetic coordinators. *CLSW2022*. [https://doi.org/10.1007/978-3-031-28956-9_6](https://doi.org/10.1007/978-3-031-28956-9_6) (EI)  [[PDF](https://yihtsy.github.io/files/Yih%20%26%20Liu%202023%20A%20Preliminary%20Quantitative%20Investigation%20of%20Chinese%20Monosyndetic%20Coordinators.pdf)]
 
 6. **Yih, Tsy**, Liu, Haitao\*. (2022). A quantitative investigation of English adnominal modifiers. *PACLIC35*. [https://aclanthology.org/2021.paclic-1.50/](https://aclanthology.org/2021.paclic-1.50/) (ACL Anthology, Scopus, EI)
 
