@@ -11,6 +11,15 @@ author_profile: true
 
 {% endif %}
 
+<h2>Conference Keynote Speeches</h2>
+
+{% for post in site.talks reversed %}
+  {% if post.type == 'Keynote Speech' or post.type == 'Young Scholar Keynote' %}
+    {% include archive-single-talk.html %}
+  {% endif %}
+{% endfor %}
+
+<h2>Invited Talks</h2>
 {% assign invited_talks = site.talks | where: 'type', 'Invited Talk' %}
 {% for post in invited_talks reversed %}
   {% include archive-single-talk.html %}
