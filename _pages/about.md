@@ -32,7 +32,7 @@ He has published **over 20 papers** in leading domestic and international journa
 
 *Linguistics Vanguard, Aphasiology, Clinical Linguistics & Phonetics, Natural Language Engineering, System, Digital Scholarship in the Humanities, Journal of Second Language Writing, Review of Cognitive Linguistics, Canadian Journal of Linguistics, Glottometrics*, as well as major Chinese journals such as *Foreign Language Teaching and Research* （外语教学与研究）, *Foreign Languages and Their Teaching* （外语与外语教学）, and *Foreign Language Journal* （外语学刊）.
 
-He has also published articles in newspapers such as *Wenhui Daily 《文汇报》* and Language and Writing Weekly 《语言文字周报》. One sole-authored paper was reprinted in *Renmin University Reprints: Linguistics and Philology* （人大复印）.
+He has also published articles in newspapers such as *Wenhui Daily* 《文汇报》 and Language and Writing Weekly 《语言文字周报》. One sole-authored paper was reprinted in *Renmin University Reprints: Linguistics and Philology* （人大复印）.
 
 ---
 
@@ -78,6 +78,8 @@ Reviewer for *Cortex*, *Aphasiology*, *Clinical Linguistics & Phonetics*, *Digit
 
 I am a big fan of **JJ Lin (Wayne) 林俊杰** and **Chengdu AG (All Gamers) 成都AG超玩会**, a professional team of *Honor of Kings*, especially the player **AG.Yinuo (一诺)**.
 
-The package **Asymgram (AG)** that I designed was named after and in honor of Chengdu AG.
+I developed the **Asymgram (AG)** package and named it in honor of Chengdu AG.
+
+Competing as **AG.AL**, the club won the [Club Championship](https://ewc-web.prod.esf-systems.com/en/press-releases/agal-crowned-ewc26-club-champion) at the 2026 Esports World Cup (EWC).
 
 The whole world is a giant AG.
