@@ -5,22 +5,19 @@ permalink: /talks/
 author_profile: true
 ---
 
-{% if site.talkmap_link == true %}
-
-<p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
-
-{% endif %}
-
 <h2>Conference Keynote Speeches</h2>
-
+<ul>
 {% for post in site.talks reversed %}
   {% if post.type == 'Keynote Speech' or post.type == 'Young Scholar Keynote' %}
-    {% include archive-single-talk.html %}
+    <li>{{ post.date | date: '%B %d, %Y' }}. <strong>{{ post.title | escape }}</strong>. {{ post.venue | escape }}{% if post.location %}, {{ post.location | escape }}{% endif %}.</li>
   {% endif %}
 {% endfor %}
+</ul>
 
 <h2>Invited Talks</h2>
+<ul>
 {% assign invited_talks = site.talks | where: 'type', 'Invited Talk' %}
 {% for post in invited_talks reversed %}
-  {% include archive-single-talk.html %}
+  <li>{{ post.date | date: '%B %d, %Y' }}. <strong>{{ post.title | escape }}</strong>. {{ post.venue | escape }}{% if post.location %}, {{ post.location | escape }}{% endif %}.</li>
 {% endfor %}
+</ul>
