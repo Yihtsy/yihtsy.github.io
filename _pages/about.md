@@ -11,7 +11,7 @@ redirect_from:
 
 **(Theo) Tsy Yih (叶子 / Zi Ye)** holds a Ph.D. in Linguistics from Zhejiang University and is currently a postdoctoral researcher at the [Center for Aging, Language, and Care Studies](https://ageing.tongji.edu.cn/), [School of Foreign Languages](https://sfs.tongji.edu.cn/), Tongji University. He is both a Mandarin- and Shanghai Wu speaker. When citing his work, please refer to him as Ts. Yih.
 
-His research interests lie in **quantitative linguistics, dependency grammar, clinical & gerontolinguistics, and natural language processing**, with a particular focus on the **measurement problem in linguistics and developing textual quantitative measures**. Currently he is working on a project in identifying linguistic biomarkers for cognitive impairment screening.
+His research interests lie in **quantitative linguistics, dependency grammar, clinical linguistics, and natural language processing**, with a particular focus on the **measurement problem in linguistics and developing textual quantitative measures**. Currently he is working on a project in identifying linguistic biomarkers for cognitive impairment screening.
 
 ---
 
@@ -20,7 +20,7 @@ His research interests lie in **quantitative linguistics, dependency grammar, cl
 - Quantitative Linguistics
 - Dependency Grammar
 - Natural Language Processing
-- Gerontolinguistics, Clinical Linguistics and Speech-Language Pathology  
+- Clinical Linguistics
   - Linguistic Biomarkers for Cognitive Impairment  
   - Textual and Syntactic Complexity Measures  
 
