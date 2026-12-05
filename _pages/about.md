@@ -70,7 +70,7 @@ He has also participated in:
 
 ### Peer Reviewer
 
-Reviewer for *Cortex*, *Aphasiology*, *Clinical Linguistics & Phonetics*, *Digital Scholarship in the Humanities*, *Journal of World Languages*, *Lingua*, *Frontiers in Psychiatry*, and the *Chinese Lexical Semantics Workshop* (CLSW).
+{% include academic-service.md %}
 
 ---
 
